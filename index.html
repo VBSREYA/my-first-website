@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My First AI Website</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 60px;
+}
+
+button {
+    padding: 15px 30px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0072ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Welcome to My First AI Website 🚀</h1>
+<p>This website was created using AI</p>
+
+<button onclick="showMessage()">Click Me</button>
+
+<p id="message"></p>
+
+</header>
+
+<script>
+function showMessage() {
+    document.getElementById("message").innerHTML =
+    "You successfully built your first AI website!";
+}
+</script>
+
+</body>
+</html>
